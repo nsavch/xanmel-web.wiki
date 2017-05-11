@@ -23,7 +23,7 @@ where
 
 The position correction function is needed to emphasize importance of difference between top positions. For example, 1 second above the 2nd player shouldn't be less rewarding than 30 seconds above the 15th player.
 
-Total rating is computed as an average score for each map the player has finished. For each player 3 of their worst negative map scores are removed. After averaging the scores are shifted so the lowest rating score is 100.
+Total rating is computed as an average score for each map the player has finished. For each player, their 3 worst negative map scores are annulled. After averaging, the scores are shifted so the lowest rating score is 100.
 
 ## Example implementation
 
@@ -35,6 +35,6 @@ Source code is available in this repo at https://github.com/nsavch/xanmel-web/bl
 
 ## Flaws
 
-While the system gives rather precise ordering of players based on their actual defrag skill I don't think it's perfect at this moment. The biggest disadvantage is that only first 15 results are stored in database for each map. So if, say, 50 players have set a time on the map, the 15th player will get huge negative rating while 16th player will get just 0. 
+While the system gives a rather precise ordering of players based on their actual defrag skill, it can still be improved upon. The biggest disadvantage is that only the first 15 results of each map are stored in the database.  So if, say, 50 players have set a time on the map, the 15th player will get huge negative rating while 16th player will get just 0. 
 
 Also the system can be affected by "adventure" maps which are hard to complete and usually have only few records set. Similar as in the above example, the system will penalise players just for completing the map.
