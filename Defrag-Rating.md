@@ -23,7 +23,7 @@ where
 
 The position correction function is needed to emphasize importance of difference between top positions. For example, 1 second above the 2nd player shouldn't be less rewarding than 30 seconds above the 15th player.
 
-Total rating is computed as an average score for each map the player has participated. For each player 3 of their worst negative map scores are removed. After averaging the scores are shifted so the lowest rating score is 100.
+Total rating is computed as an average score for each map the player has finished. For each player 3 of their worst negative map scores are removed. After averaging the scores are shifted so the lowest rating score is 100.
 
 ## Example implementation
 
